@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "surah": "Fatiha",
+    "ayah": 1,
+    "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "translation": "Rahman ve Rahim olan Allah'ın adıyla.",
+    "words": [
+      {
+        "word": "اللَّهِ",
+        "meaning": "Allah"
+      },
+      {
+        "word": "الرَّحْمَٰنِ",
+        "meaning": "Rahman"
+      }
+    ]
+  }
+]
